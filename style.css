@@ -1,0 +1,43 @@
+/* Styles généraux */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Arial, sans-serif;
+color: #333;
+line-height: 1.6;
+}
+/* Navigation */
+nav {
+background-color: #1a1a2e;
+padding: 15px;
+text-align: center;
+position: sticky;
+top: 0;
+}
+nav a {
+color: white;
+text-decoration: none;
+margin: 0 15px;
+font-size: 16px;
+}
+nav a:hover {
+color: #FF7047;
+}
+/* Sections */
+section {
+padding: 60px 40px;
+max-width: 900px;
+margin: 0 auto;
+}
+section:nth-child(even) {
+background-color: #f9f9f9;
+}
+h1 { font-size: 2.5em; color: #1a1a2e; }
+h2 { font-size: 1.8em; color: #FF7047; margin-bottom: 20px; }
+/* Compétences */
+ul { list-style: none; padding: 0; }
+ul li::before { content: "
+               
